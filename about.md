@@ -23,13 +23,16 @@ I am interested in computer vision, natural language processing, and machine lea
 
 ### 🔥 News
 <hr>
+- *2026.10*: &nbsp;🎉 Presented our **[SoftmaxGRPO](https://proceedings.colm.cc/paper_files/paper/2026/hash/aefb164890f80762128efc135205a308-Abstract-Conference.html)** poster at COLM 2026.
+- *2026.08*: &nbsp;🎉🎉 **[HypoExplore](https://aclanthology.org/2026.findings-emnlp.2285/)** was accepted to Findings of EMNLP 2026.
+- *2026.03*: &nbsp;📄 [New Work] **[Text-to-Stage](https://arxiv.org/abs/2603.17832)** is on arXiv.
+- *2026.01*: &nbsp;🎉🎉 **[ProxyThinker](https://vislang.ai/publications/xiao2026proxythinker)** was accepted to ICLR 2026.
 - *2025.10*: &nbsp;📄 [New Work] **[Decoding the dark proteome](https://arxiv.org/abs/2510.07337)** is on arXiv.
+- *2025.09*: &nbsp;🎉🎉 **[cFreD](https://arxiv.org/abs/2503.21721)** was accepted to WACV 2026.
 - *2025.06*: &nbsp;📄 [New Work] **[GViT](https://arxiv.org/abs/2506.23532)** is on arXiv.
-- *2025.05*: &nbsp;📄 [New Work] **[ProxyThinker](https://arxiv.org/abs/2505.24872)** is on arXiv.
-- *2025.03*: &nbsp;🎉🎉 **[cFreD](https://arxiv.org/abs/2503.21721)** is accepted at WACV 2026.
-- *2024.11*: &nbsp;🎉🎉 **[Panel-of-Peers](https://arxiv.org/abs/2509.01610)** is accepted at ICCV 2025.
+- *2025.06*: &nbsp;🎉🎉 **[Panel-of-Peers](https://arxiv.org/abs/2509.01610)** was accepted to ICCV 2025.
+- *2024.07*: &nbsp;🎉🎉 **[ViC-MAE](https://jeffhernandez1995.github.io/vicmae/)** was accepted to ECCV 2024.
 - *2024.06*: &nbsp;📄 [New Work] **[GenLLaVA](https://arxiv.org/abs/2406.11262)** is on arXiv.
-- *2023.11*: &nbsp;🎉🎉 **[ViC-MAE](https://jeffhernandez1995.github.io/vicmae/)** accepted at ECCV 2024.
 - *2022.08*: &nbsp;🚀 Started PhD journey at Rice University under Prof. Vicente Ordonez.
 
 ### 📝 Preprints
