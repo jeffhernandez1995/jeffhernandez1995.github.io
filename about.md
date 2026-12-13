@@ -34,6 +34,14 @@ I am interested in computer vision, natural language processing, and machine lea
 
 ### 📝 Preprints
 <hr>
+<div class='paper-box' style="flex-wrap: nowrap"><div class="paper-box-image"><div><img src="{{ '/pictures/text_to_stage_teaser.webp' | relative_url }}" alt="Alice sits at middle left, the March Hare at back center, and the Hatter at front right on the predicted stage." width="150"></div></div>
+<div class='paper-box-text' markdown="1">
+<b>Text-to-Stage: Spatial Layouts from Long-form Narratives</b>. [[arXiv]](https://arxiv.org/abs/2603.17832){: aria-label="Text-to-Stage on arXiv"} <br />
+<b>Jefferson Hernandez</b>, Swarnadeep Saha, Chenxi Whitehouse, Sanjeel Parekh, Calvin Murdock, Yuliang Li, W. Owen Brimijoin, Vamsi Krishna Ithapu, Ishwarya Ananthabhotla <br />
+March 2026 <br />
+</div>
+</div>
+
 <div class='paper-box'><div class="paper-box-image"><div><img src="{{ '/pictures/decoding_protome.png' | relative_url }}" alt="Decoding the Dark Proteome teaser" width=150px></div></div>
 <div class='paper-box-text' markdown="1">
 <b>Decoding the Dark Proteome: Deep Learning-Enabled Discovery of Druggable </b>
@@ -53,17 +61,9 @@ June 2025 <br />
 </div>
 </div>
 
-<div class='paper-box'><div class="paper-box-image"><div><img src="{{ '/pictures/proxythinker_teaser.png' | relative_url }}" alt="ProxyThinker teaser" width=150px></div></div>
-<div class='paper-box-text' markdown="1">
-<b>ProxyThinker: Test-Time Guidance through Small Visual Reasoners</b>. [[arxiv]](https://arxiv.org/abs/2505.24872) <br />
-Zilin Xiao, Jaywon Koo, Siru Ouyang, <b>Jefferson Hernandez</b>, Yu Meng, Vicente Ordonez <br />
-May 2025 <br />
-</div>
-</div>
-
 <div class='paper-box'><div class="paper-box-image"><div><img src="{{ '/pictures/genllava_teaser.png' | relative_url }}" alt="GenLLaVA teaser" width=150px></div></div>
 <div class='paper-box-text' markdown="1">
-<b>Generative Visual Instruction Tuning</b>. [[arxiv]](https://arxiv.org/abs/2406.11262) <br />
+<b>Generative Visual Instruction Tuning</b>. [[arxiv]](https://arxiv.org/abs/2406.11262) [[Code]](https://github.com/jeffhernandez1995/GenLlaVA){: aria-label="GenLLaVA code on GitHub"} [[Dataset]](https://huggingface.co/datasets/jefehern/genllava){: aria-label="GenLLaVA dataset on Hugging Face"} <br />
 <b>Jefferson Hernandez</b>, Ruben Villegas and Vicente Ordonez <br />
 June 2024 <br />
 </div>
@@ -71,9 +71,33 @@ June 2024 <br />
 
 ### 📝 Publications 
 <hr>
+<div class='paper-box' style="flex-wrap: nowrap"><div class="paper-box-image"><div><img src="{{ '/pictures/hypoexplore_teaser.webp' | relative_url }}" alt="A branching tree of candidate architectures highlights the path to the highest-accuracy model." width="150"></div></div>
+<div class='paper-box-text' markdown="1">
+<b>HypoExplore: Agentic Discovery with Active Hypothesis Exploration</b>. [[Paper]](https://aclanthology.org/2026.findings-emnlp.2285/){: aria-label="HypoExplore paper at ACL Anthology"} [[arXiv]](https://arxiv.org/abs/2604.12999){: aria-label="HypoExplore preprint on arXiv"} [[Code]](https://github.com/JaywonKoo17/HypoExplore){: aria-label="HypoExplore code on GitHub"} <br />
+Jaywon Koo, <b>Jefferson Hernandez</b>, Ruozhen He, Hanjie Chen, Chen Wei, Vicente Ordonez <br />
+Findings of EMNLP 2026 <br />
+</div>
+</div>
+
+<div class='paper-box' style="flex-wrap: nowrap"><div class="paper-box-image"><div><img src="{{ '/pictures/softmaxgrpo_teaser.webp' | relative_url }}" alt="Prompt weight versus pass rate. Lower softmax temperatures give more weight to harder prompts." width="150"></div></div>
+<div class='paper-box-text' markdown="1">
+<b>SoftmaxGRPO: Learning to Reason using Softmax Advantage Group Estimation</b>. [[arXiv]](https://arxiv.org/abs/2608.09271){: aria-label="SoftmaxGRPO on arXiv"} [[Code]](https://github.com/jeffhernandez1995/softmaxgrpo){: aria-label="SoftmaxGRPO code on GitHub"} <br />
+<b>Jefferson Hernandez</b>, Jaywon Koo, Zilin Xiao, Chen Wei, Vicente Ordonez <br />
+[COLM 2026](https://vislang.ai/publications/hernandez2026softmaxgrpo){: aria-label="SoftmaxGRPO at COLM 2026, VisLang Lab record"} <br />
+</div>
+</div>
+
+<div class='paper-box' style="flex-wrap: nowrap"><div class="paper-box-image"><div><img src="{{ '/pictures/proxythinker_teaser.png' | relative_url }}" alt="A small reasoning expert and its base model guide a larger model's answer to a visual query." width="150"></div></div>
+<div class='paper-box-text' markdown="1">
+<b>ProxyThinker: Test-Time Guidance through Small Visual Reasoners</b>. [[arXiv]](https://arxiv.org/abs/2505.24872){: aria-label="ProxyThinker on arXiv"} [[Code]](https://github.com/MrZilinXiao/ProxyThinker){: aria-label="ProxyThinker code on GitHub"} <br />
+Zilin Xiao, Jaywon Koo, Siru Ouyang, <b>Jefferson Hernandez</b>, Yu Meng, Vicente Ordonez <br />
+[ICLR 2026](https://vislang.ai/publications/xiao2026proxythinker){: aria-label="ProxyThinker at ICLR 2026, VisLang Lab record"} <br />
+</div>
+</div>
+
 <div class='paper-box'><div class='paper-box-image'><div><img src="{{ '/pictures/cfred_teaser.png' | relative_url }}" alt="cFreD teaser" width=150px></div></div>
 <div class='paper-box-text' markdown="1">
-<b>Evaluating Text-to-Image Synthesis with a Conditional Fréchet Distance</b> [[arxiv]](https://arxiv.org/abs/2503.21721) [[Code]](https://github.com/JaywonKoo17/FIDMetric)<br />
+<b>Evaluating Text-to-Image Synthesis with a Conditional Fréchet Distance</b> [[arxiv]](https://arxiv.org/abs/2503.21721) [[Code]](https://github.com/JaywonKoo17/cFreD){: aria-label="cFreD code on GitHub"}<br />
 Jaywon Koo*, <b>Jefferson Hernandez*</b>, Moayed Haji-Ali, Ziyan Yang, Vicente Ordonez <br />
 *Equal contribution. March 2025, WACV 2026 <br />
 </div>
