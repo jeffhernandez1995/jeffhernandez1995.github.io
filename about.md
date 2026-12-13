@@ -11,13 +11,11 @@ redirect_from:
     <img src="{{ '/pictures/me.png' | relative_url }}" alt="Portrait of Jefferson Hernandez">
   </div>
   <div class="about-hero__text" markdown="1">
-Hola! I’m **Jefferson Hernandez**, a PhD candidate in Computer Science at [Rice University](https://cs.rice.edu/), expecting to graduate in May 2027. I work on training, post-training, and evaluation of multimodal large language models with [Prof. Vicente Ordóñez-Román](https://vicenteordonez.com/) in the [VisLang Lab](https://vislang.ai/).
-
-I’m looking for full-time research and engineering roles after graduation. **[View my CV (PDF)]({{ '/cv_jeffhernandez.pdf' | relative_url }}){: style="color: #214f9b; text-decoration: underline;"}**
+Hola! I’m **Jefferson Hernandez**, a PhD candidate in Computer Science at [Rice University](https://cs.rice.edu/), expecting to graduate in May 2027. I work on training, post-training, and evaluation of multimodal large language models with [Prof. Vicente Ordóñez-Román](https://vicenteordonez.com/) in the [VisLang Lab](https://vislang.ai/). I’m looking for full-time research and engineering roles after graduation. **[View my CV (PDF)]({{ '/cv_jeffhernandez.pdf' | relative_url }}){: style="color: #214f9b; text-decoration: underline;"}**
 
 In 2026, I interned at [Adobe Research](https://research.adobe.com/) with [Kushal Kafle](https://kushalkafle.com/) and [Zhihong Ding](https://research.adobe.com/person/zhihong-ding/). I previously interned at [Meta Reality Labs](https://tech.facebook.com/reality-labs/) with [Ishwarya Ananthabhotla](https://www.ishwarya.me/) in 2025 and at Adobe Research with [Kushal Kafle](https://kushalkafle.com/) in 2024. I also collaborated with [Ruben Villegas](https://rubenvillegas.github.io/) on self-supervised learning for video.
 
-Prior to this, I obtained my bachelor's degree in Industrial Engineering from [ESPOL](http://www.espol.edu.ec/) (top 1% of the class), where I worked with [Prof. Andres G. Abad](https://www.researchgate.net/profile/Andres-Abad-2) on machine learning and computer vision. I also worked as a research assistant at [INARI Lab](https://inarilab.com/) on applications of computer vision to retail. I have also shortly worked as a Computer Vision engineer at [adaviv](https://www.adaviv.com/).
+Prior to this, I obtained my bachelor's degree in Industrial Engineering from [ESPOL](http://www.espol.edu.ec/) (top 1% of the class), where I worked with [Prof. Andres G. Abad](https://www.researchgate.net/profile/Andres-Abad-2) on machine learning and computer vision. I also worked as a research assistant at [INARI Lab](https://x.com/InariAILab) on applications of computer vision to retail. I have also shortly worked as a Computer Vision engineer at [adaviv](https://www.adaviv.com/).
 
 I am interested in computer vision, natural language processing, and machine learning. I am particularly interested in test-time-training for LLMs and self-supervised learning for images, text, video and audio. As a PhD student, I am always eager to collaborate with other researchers. If you are interested in working with me, feel free to reach out to me via email.
   </div>
@@ -26,7 +24,7 @@ I am interested in computer vision, natural language processing, and machine lea
 ### 🔥 News
 <hr>
 - *2026.10*: &nbsp;🎉 Presented our **[SoftmaxGRPO](https://proceedings.colm.cc/paper_files/paper/2026/hash/aefb164890f80762128efc135205a308-Abstract-Conference.html)** poster at COLM 2026.
-- *2026.08*: &nbsp;🎉🎉 **[HypoExplore](https://aclanthology.org/2026.findings-emnlp.2285/)** was accepted to Findings of EMNLP 2026.
+- *2026.08*: &nbsp;🎉🎉 **[HypoExplore](https://aclanthology.org/2026.findings-emnlp.2285/)** was accepted to EMNLP 2026.
 - *2026.03*: &nbsp;📄 [New Work] **[Text-to-Stage](https://arxiv.org/abs/2603.17832)** is on arXiv.
 - *2026.01*: &nbsp;🎉🎉 **[ProxyThinker](https://vislang.ai/publications/xiao2026proxythinker)** was accepted to ICLR 2026.
 - *2025.10*: &nbsp;📄 [New Work] **[Decoding the dark proteome](https://arxiv.org/abs/2510.07337)** is on arXiv.
