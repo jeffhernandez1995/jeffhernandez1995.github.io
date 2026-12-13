@@ -11,9 +11,11 @@ redirect_from:
     <img src="{{ '/pictures/me.png' | relative_url }}" alt="Portrait of Jefferson Hernandez">
   </div>
   <div class="about-hero__text" markdown="1">
-Hola! I am **Jefferson Hernandez**, a PhD student in Computer Science at [Rice University](https://cs.rice.edu/), working in self-supervised learning for multimodal data and reasoning in Large language models under the supervision of [Prof. Vicente Ordonez](http://vicenteordonez.com) at [Vislang Lab](https://www.vislang.ai).
+Hola! I’m **Jefferson Hernandez**, a PhD candidate in Computer Science at [Rice University](https://cs.rice.edu/), expecting to graduate in May 2027. I work on training, post-training, and evaluation of multimodal large language models with [Prof. Vicente Ordóñez-Román](https://vicenteordonez.com/) in the [VisLang Lab](https://vislang.ai/).
 
-I am currently a Research Intern at [Meta Reality Labs](https://tech.facebook.com/reality-labs/) working with [Ishwarya Ananthabhotla](https://www.ishwarya.me/). I previously interned at [Adobe Research](https://research.adobe.com/) working with [Kushal Kafle](https://kushalkafle.com/). I have also colaborated with [Ruben Villegas](https://rubenvillegas.me/) on self-supervised learning for video data.
+I’m looking for full-time research and engineering roles after graduation. **[View my CV (PDF)]({{ '/cv_jeffhernandez.pdf' | relative_url }}){: style="color: #214f9b; text-decoration: underline;"}**
+
+In 2026, I interned at [Adobe Research](https://research.adobe.com/) with [Kushal Kafle](https://kushalkafle.com/) and [Zhihong Ding](https://research.adobe.com/person/zhihong-ding/). I previously interned at [Meta Reality Labs](https://tech.facebook.com/reality-labs/) with [Ishwarya Ananthabhotla](https://www.ishwarya.me/) in 2025 and at Adobe Research with [Kushal Kafle](https://kushalkafle.com/) in 2024. I also collaborated with [Ruben Villegas](https://rubenvillegas.github.io/) on self-supervised learning for video.
 
 Prior to this, I obtained my bachelor's degree in Industrial Engineering from [ESPOL](http://www.espol.edu.ec/) (top 1% of the class), where I worked with [Prof. Andres G. Abad](https://www.researchgate.net/profile/Andres-Abad-2) on machine learning and computer vision. I also worked as a research assistant at [INARI Lab](https://inarilab.com/) on applications of computer vision to retail. I have also shortly worked as a Computer Vision engineer at [adaviv](https://www.adaviv.com/).
 
